@@ -1,0 +1,100 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Byte-compiled / optimized / DLL files
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# -------------------------
+# ML / Data Science
+# -------------------------
+
+# Model artifacts
+saved_models/Model/
+*.h5
+*.hdf5
+*.pb
+*.ckpt
+*.tflite
+*.onnx
+
+# Pickle files
+*.pkl
+*.pickle
+*.joblib
+
+# TensorBoard logs
+logs/
+tensorboard/
+
+# Large intermediate files
+*.npz
+*.npy
+
+# -------------------------
+# Data Files
+# (Keep raw dataset out of Git)
+# -------------------------
+data/melb_data.csv
+data/*.csv
+data/*.xlsx
+data/*.xls
+
+# If you want to track Training_data.csv & Test_data.csv,
+# remove the data/*.csv rule above.
+
+# -------------------------
+# OS / Editor junk
+# -------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# VSCode
+.vscode/
+.history/
+
+# PyCharm
+.idea/
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+*.out
+*.err
+
+# -------------------------
+# Other
+# -------------------------
+*.zip
+*.tar
+*.gz
+
+# Ignore local environment config
+.env
+
