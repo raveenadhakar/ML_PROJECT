@@ -218,6 +218,4 @@ python src/Model_validation_and_exporting.py
 
 ---
 
-## 👤 Author
-**Daran K**  
-Data Science & Machine Learning Projects
+
